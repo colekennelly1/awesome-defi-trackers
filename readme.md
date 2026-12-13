@@ -218,6 +218,7 @@ DISCLAIMER: Nothing contained in this repository should be considered financial 
 - https://skew.com/dashboard/decentralized-finance
 - https://explore.duneanalytics.com/public/dashboards/sSboszw8HIp3loFKBXv6uTMW9U3qac4bQF3weikS
 - https://ethereumprice.org/defi-charts/
+- https://holosol.xyz/ (Verifiable 10-origin DeFi EV & 37-DEX Solana LP tracker + x402 API at https://holosol.xyz/api/x402/arena and https://ftl.holosol.xyz)
 - https://whois0x.io/defimarket
 - https://twitter.com/defiAlerts
 - https://defi.dapp.review/
