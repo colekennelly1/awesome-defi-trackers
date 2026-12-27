@@ -74,6 +74,7 @@ DISCLAIMER: Nothing contained in this repository should be considered financial 
 - https://explore.duneanalytics.com/public/dashboards/pGTX8kT2THRQ8EEXWyQuSMgFQepiK9LAChJikHKG
 - https://aave-futuristic-dashboard.now.sh
 - https://explore.duneanalytics.com/public/dashboards/HrS0DJHrfmOdXhm59rozYjt7pSsa5p9VF4CcGO8a
+- https://www.bitpont.com/earn/base/aave/usdc/
 
 ## Ampleforth
 - https://www.ampleforth.org/dashboard/
