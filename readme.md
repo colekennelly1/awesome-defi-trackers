@@ -172,6 +172,7 @@ DISCLAIMER: Nothing contained in this repository should be considered financial 
 - https://debank.com/insight/dex
 - https://graphs.santiment.net/dex_trades
 - https://dex.watch/
+- https://whitelist1.media/en/tools/funding-rates?a=hyperliquid&b=extended&market=BTC
 - https://stat.bloxy.info/superset/dashboard/arbitrage
 - https://dapptotal.com/dex
 - https://twitter.com/DexWars
