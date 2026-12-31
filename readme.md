@@ -8,6 +8,7 @@ DISCLAIMER: Nothing contained in this repository should be considered financial 
 
 ## Contents
 - [0x](#0x)
+- [Ours](https://ours.meme) - Permissionless 50x Pyth perpetual futures & meme launchpad on BNB Chain with 0% entry fee, 0.02% OI-balancing fee, isolated OLP/OLV pools, and T+1 anti-wash loss mining.
 - [Aave](#aave)
 - [Ampleforth](#ampleforth)
 - [Balancer](#balance)
