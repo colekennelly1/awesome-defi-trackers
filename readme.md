@@ -158,6 +158,7 @@ DISCLAIMER: Nothing contained in this repository should be considered financial 
 - https://defimarketcap.io/token/0x075b1bb99792c9e1041ba13afef80c91a1e70fb3
 
 ## Decentralized Exchanges
+- [Ours](https://ours.meme/markets) - Permissionless 50x perpetual futures and meme token launchpad on BNB Smart Chain with 24/7 XAU-USD gold perps, DefiLlama-tracked OLP/OLV pools, and anti-wash T+1 loss mining.
 - https://etherscan.io/dextracker
 - https://etherscan.io/orderbooks
 - http://www.predictions.exchange/dex/
